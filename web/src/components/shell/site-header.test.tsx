@@ -21,6 +21,30 @@ vi.mock("next/link", () => ({
 }));
 
 describe("SiteHeader", () => {
+  it("keeps shell class hooks for header navigation surfaces", () => {
+    const { container } = render(
+      <SiteHeader
+        alternateLanguagePath="/en"
+        brandMark="风云英歌"
+        currentPath="/"
+        isEnglish={false}
+        links={[{ href: "/", label: "首页", openInNewTab: false }]}
+        mobileMenuEyebrow="导航"
+        mobileNavigationLabel="移动导航"
+        mobilePrimaryCta="联系合作"
+        primaryNavigationLabel="主导航"
+        switchLanguageLabel="EN"
+        toggleNavigationLabel="打开导航"
+      />,
+    );
+
+    expect(screen.getByRole("banner")).toHaveClass("site-header", "site-header--transparent");
+    expect(screen.getByRole("navigation", { name: "主导航" })).toHaveClass("site-nav");
+    expect(container.querySelector(".site-header__inner")).not.toBeNull();
+    expect(container.querySelector(".site-lang-switch")).not.toBeNull();
+    expect(container.querySelector(".site-mobile-menu")).not.toBeNull();
+  });
+
   it("switches from transparent to solid after scroll", () => {
     render(
       <SiteHeader

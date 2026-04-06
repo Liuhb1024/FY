@@ -8,7 +8,6 @@ import { localizePath } from "../lib/localization";
 import { getPortalCopy } from "../lib/portal-copy";
 import { getLocaleFromPathname, isEnglishLocale } from "../lib/site-locale";
 import { BackToTop } from "./back-to-top";
-import { DocumentLanguage } from "./document-language";
 import { PageVisitTracker } from "./page-visit-tracker";
 import { SiteFooter, type SiteShellContact, type SiteShellSocial } from "./shell/site-footer";
 import { SiteHeader, type SiteShellNavigationLink } from "./shell/site-header";
@@ -72,7 +71,6 @@ export function SiteShell({ navigation, contact, social, children }: SiteShellPr
       <Suspense fallback={null}>
         <PageVisitTracker />
       </Suspense>
-      <DocumentLanguage />
       <BackToTop />
       <a className="skip-link" href="#main-content">
         {copy.skipLink}

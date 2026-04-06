@@ -1,0 +1,139 @@
+.culture-editorial-page {
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 5.5rem);
+}
+
+.culture-editorial-hero,
+.culture-editorial-rhythm {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: stretch;
+}
+
+.culture-editorial-rhythm--reverse {
+  grid-template-columns: minmax(18rem, 0.8fr) minmax(0, 1.2fr);
+}
+
+.culture-editorial-panel,
+.culture-force-card,
+.culture-article-card,
+.culture-dual-exit .conversion-panel {
+  background:
+    linear-gradient(150deg, rgba(17, 21, 29, 0.96), rgba(8, 10, 15, 0.92)),
+    rgba(10, 12, 18, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.22);
+}
+
+.culture-editorial-panel {
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+}
+
+.culture-editorial-panel--copy,
+.culture-editorial-panel--visual,
+.culture-definition-highlights,
+.culture-force-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.culture-editorial-hero h1 {
+  margin: 0;
+  font-size: clamp(3.2rem, 7vw, 5.8rem);
+  line-height: 0.95;
+  font-family: var(--serif);
+}
+
+.culture-editorial-subtitle {
+  margin: 0;
+  color: rgba(244, 237, 228, 0.74);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.culture-editorial-body,
+.culture-definition-highlights li,
+.culture-force-card p,
+.culture-article-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.85;
+}
+
+.culture-force-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.9fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.culture-force-cards,
+.culture-article-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.culture-force-card,
+.culture-article-card {
+  padding: 1.2rem;
+}
+
+.culture-force-card span,
+.culture-article-card .content-meta {
+  color: var(--gold);
+}
+
+.culture-force-visual img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.culture-force-placeholder {
+  display: grid;
+  place-items: center;
+  min-height: 360px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(202, 161, 96, 0.16), rgba(138, 51, 39, 0.12));
+  color: rgba(244, 237, 228, 0.82);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.culture-definition-highlights ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.culture-meaning-section,
+.culture-fengyun-bridge,
+.culture-dual-exit {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.culture-signal-band {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 960px) {
+  .culture-editorial-hero,
+  .culture-editorial-rhythm,
+  .culture-editorial-rhythm--reverse,
+  .culture-force-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .culture-editorial-hero h1 {
+    font-size: clamp(2.8rem, 12vw, 4rem);
+  }
+}
